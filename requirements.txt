@@ -1,0 +1,7 @@
+langchain>=1.0,<2
+langchain-openai>=1.0,<2
+langchain-anthropic>=1.0,<2
+langchain-nebius
+pinecone>=10.3,<11
+streamlit>=1.45,<2
+python-dotenv>=1,<2
